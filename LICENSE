@@ -1,0 +1,114 @@
+Aiba AI Virtual Assistant - View Only and Check License
+
+Copyright (c) 2026 Muhammad Hafeez.
+All rights reserved.
+
+This View Only and Check License ("License") applies to the project known as
+"Aiba AI Virtual Assistant" and to all source code, user interface code,
+documentation, assets, designs, scripts, automation logic, AI assistant logic,
+branding, configuration, and related materials contained in this repository
+(collectively, the "Software").
+
+The Software is an advanced AI virtual assistant built using Python,
+JavaScript, Eel, Web Speech API, and AI-based automation technologies. The
+Software is protected source code. It is made available publicly only so that
+users may view, inspect, check, and study the source code for personal,
+non-commercial, educational reference.
+
+1. Limited Permission
+
+Subject to full compliance with this License, the copyright holder grants you
+a limited, revocable, non-exclusive, non-transferable, non-sublicensable
+permission to:
+
+- view the Software;
+- study the Software for personal educational reference;
+- inspect or check the Software to understand how it works; and
+- fork the repository only for personal viewing and educational reference.
+
+No other permission, license, or right is granted, whether express, implied,
+by estoppel, or otherwise.
+
+2. Strict Restrictions
+
+You may not, directly or indirectly:
+
+- modify, adapt, translate, transform, or create derivative works based on the
+  Software;
+- copy, reproduce, duplicate, scrape, mirror, or extract the Software except as
+  technically necessary to view it on GitHub or in a personal reference fork;
+- redistribute, reupload, publish, republish, share, transfer, or make the
+  Software available through any other repository, website, package manager,
+  marketplace, cloud service, file host, or platform;
+- sublicense, rent, lease, lend, sell, resell, monetize, commercialize, or use
+  the Software for any commercial purpose;
+- use the Software, in whole or in part, in any product, service, startup,
+  client project, paid work, training dataset, template, code generator,
+  marketplace listing, or commercial AI system;
+- remove, hide, alter, or obscure any copyright notice, license notice,
+  attribution, project name, author credit, branding, or ownership statement;
+- claim, imply, or represent that you created, own, maintain, sponsor, or are
+  affiliated with the Software;
+- use the names "Aiba AI", "Aiba AI Virtual Assistant", or any similar name,
+  mark, logo, visual identity, or branding in a way that suggests ownership,
+  endorsement, or affiliation; or
+- bypass, weaken, remove, or alter any license, attribution, security, access,
+  or ownership notices included with the Software.
+
+3. Forking
+
+Forking is allowed only for personal viewing, inspection, checking, and
+educational reference. A fork does not grant any right to modify, redistribute,
+reupload, publish, sublicense, sell, commercialize, or claim ownership of the
+Software. All forks must preserve this License and all copyright, credit, and
+ownership notices.
+
+4. Ownership
+
+The Software, including all copyright, source code, architecture, design,
+branding, names, assets, ideas expressed in code, and project identity, remains
+the exclusive property of Muhammad Hafeez. Full ownership and all intellectual
+property rights are retained by the original creator. No title or ownership is
+transferred to any viewer, user, contributor, fork owner, or third party.
+
+5. No Contribution Rights
+
+Public visibility of the repository does not create any right to submit,
+merge, demand acceptance of, or distribute modifications. Any feedback,
+suggestion, issue, comment, or other communication may be reviewed at the sole
+discretion of the copyright holder and does not create any license, ownership,
+or compensation obligation.
+
+6. No Warranty
+
+The Software is provided for viewing and educational reference only, "AS IS"
+and "AS AVAILABLE", without warranty of any kind. The copyright holder makes no
+representations or warranties regarding accuracy, reliability, security,
+fitness for a particular purpose, non-infringement, availability, or continued
+maintenance.
+
+7. No Liability
+
+To the maximum extent permitted by law, Muhammad Hafeez shall not be liable for
+any direct, indirect, incidental, consequential, special, exemplary, punitive,
+or other damages arising from or related to viewing, studying, forking,
+referencing, attempting to run, or otherwise interacting with the Software.
+
+8. Termination
+
+Any violation of this License immediately and automatically terminates all
+permissions granted to you. Upon termination, you must stop using, viewing,
+forking, referencing, or accessing the Software except where continued access
+cannot legally be restricted by the platform hosting the repository. The
+restrictions, ownership provisions, warranty disclaimer, and liability limits
+survive termination.
+
+9. Reservation of Rights
+
+All rights not expressly granted in this License are reserved by Muhammad
+Hafeez. No open-source license is granted. The Software is not licensed under
+MIT, Apache, GPL, BSD, Creative Commons, or any other public open-source or
+free-software license.
+
+By accessing, viewing, forking, or studying this repository, you acknowledge
+that you have read, understood, and agreed to this License.

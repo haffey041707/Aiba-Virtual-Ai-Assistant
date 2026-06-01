@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiba</title>
+
+    <link 
+       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+       rel="stylesheet" 
+       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+       crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/textillate.js/0.4.0/animate.css"/>
+    <link rel="stylesheet" href="style.css?v=20260601-settings-v84"/>
+</head>
+<body>
+
+<!-- Response Fullscreen Overlay -->
+<div id="siriwave-overlay" class="siriwave-orb orb-left" role="button" tabindex="0" aria-label="Toggle voice mode" aria-pressed="false">
+    <button id="close-siri" class="close-btn">
+        <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="siri-container">
+        <div class="sun-shell">
+            <div class="response-sun" aria-hidden="true"></div>
+        </div>
+    </div>
+</div>
+
+<div id="siriwave-overlay-right" class="siriwave-orb orb-right" role="button" tabindex="0" aria-label="Toggle voice mode" aria-pressed="false">
+    <div class="siri-container">
+        <div class="sun-shell">
+            <div class="response-sun" aria-hidden="true"></div>
+        </div>
+    </div>
+</div>
+
+<section class="text-center">
+      <div class="row">
+        <div class="col-md-1"></div>
+            <div class="col-md-10">
+                <div class="d-flex justify-content-center align-items-center" 
+                style="height:80vh;">
+               <div id="Jarvishood">
+                 <div class="square">
+                    <span class="circle"></span>
+                    <span class="circle"></span>
+                    <span class="circle"></span>
+                    <canvas id="canvasOne" width="200" height="200"></canvas>
+                  </div>
+                </div>
+
+              </div>
+              <h4 class="text text-bold text-center hero-title"><span>Aiba Virtual Assistant</span></h4>
+              <div id="inlinePrompt" class="inline-prompt" aria-live="polite" aria-atomic="true"></div>
+              
+              <!-- Buttons and Bars Above -->
+              <div class="top-container">
+                <!-- Buttons -->
+                <div class="buttons-container">
+                  <input type="text" id="searchInput" class="search-input" placeholder="Ask anything..."/>
+                </div>
+              </div>
+
+            </div>
+            </div>
+            <div class="col-md-1"></div>
+        </div>
+
+
+</section>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+           integrity="sha384-MrcW6ZMFYlzcLABNI+NtUVF0sA7MsXsP1UyJoMpp4YCLEuNSfAP+JcXn/tWtIaxVXM"
+           crossorigin="anonymous"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/textillate.js/0.4.0/jquery.textillate.min.js"></script>
+   <script src="script.js?v=20260526-ring-speed-v80"></script>
+   <!-- Load main.js last so all libraries are ready -->
+   <script src="main.js?v=20260601-settings-v123"></script>
+   <script src="eel.js"></script>
+
+</body>
+</html>
