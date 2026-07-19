@@ -1,4 +1,4 @@
-# Aiba AI
+# Aiba AI VIRTUAL ASSISTANT
 
 > Protected Source Code: view-only educational reference. No copying,
 > modification, redistribution, reuploading, sublicensing, selling, or
